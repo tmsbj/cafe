@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="AppTheme" parent="Theme.Material3.Light.NoActionBar">
+        <!-- فونت -->
+        <item name="android:fontFamily">@font/yekanbakh_regular</item>
+        <item name="fontFamily">@font/yekanbakh_regular</item>
+        <item name="textAppearanceLabelLarge">@style/TextAppearance.Cafe.Label</item>
+        <item name="textAppearanceTitleSmall">@style/TextAppearance.Cafe.Label</item>
+
+        <!-- رنگ‌ها -->
+        <item name="colorPrimary">#4E342E</item>
+        <item name="colorOnPrimary">#FFFFFF</item>
+        <item name="colorSecondary">#C8A27A</item>
+        <item name="colorSurface">#FFFFFF</item>
+        <item name="colorOnSurface">#3E2723</item>
+        <item name="colorControlActivated">#4E342E</item>
+        <item name="android:colorBackground">#FAF6F1</item>
+        <item name="android:textColorPrimary">#3E2723</item>
+        <item name="android:textColorSecondary">#8D6E63</item>
+        <item name="android:textColorHint">#A1887F</item>
+        <item name="android:statusBarColor">#3E2723</item>
+        <item name="android:navigationBarColor">#3E2723</item>
+    </style>
+
+    <style name="TextAppearance.Cafe.Label" parent="TextAppearance.Material3.LabelLarge">
+        <item name="android:fontFamily">@font/yekanbakh_regular</item>
+        <item name="fontFamily">@font/yekanbakh_regular</item>
+    </style>
+</resources>

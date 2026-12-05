@@ -1,0 +1,34 @@
+apply plugin: 'com.android.application'
+
+android {
+    //noinspection GradleDependency
+    compileSdk 36
+    namespace = 'core'
+
+    defaultConfig {
+        //noinspection OldTargetApi
+        targetSdk 36
+        minSdk 24
+        versionCode 1
+        versionName "1.0"
+        applicationId "ir.tahmasbi.cafe"
+    }
+
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_17
+        targetCompatibility JavaVersion.VERSION_17
+    }
+
+    buildTypes {
+        release {
+            signingConfig signingConfigs.debug
+            minifyEnabled true
+            proguardFiles getDefaultProguardFile('proguard-android-optimize.txt'), 'proguard-rules.pro'
+        }
+    }
+}
+
+dependencies {
+    implementation 'androidx.appcompat:appcompat:1.8.0'
+    implementation 'com.google.android.material:material:1.14.0'
+}
